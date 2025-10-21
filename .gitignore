@@ -1,0 +1,46 @@
+# Build artifacts
+/modules/
+.libs/
+*.lo
+*.la
+*.o
+*.so
+*.dep
+Makefile
+Makefile.fragments
+Makefile.objects
+libtool
+config.h
+config.h.in~
+config.log
+config.nice
+config.status
+configure~
+aclocal.m4
+autom4te.cache/
+build/
+include/
+
+# Generated build/test files
+run-tests.php
+gen_stub.php
+
+# Vendor tools (downloaded by build scripts)
+PHP-Parser-*/
+
+# Test artifacts
+php_test_results_*.txt
+tests/.duckversions/
+tests/*.out
+tests/*.diff
+tests/*.exp
+tests/*.log
+tests/*.sh
+tests/*.php
+
+# OS/Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
